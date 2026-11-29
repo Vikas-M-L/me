@@ -129,9 +129,8 @@ const educationInfo = {
       logo: require("./assets/images/cit-logo.jpg"),
       subHeader: "Bachelor of Engineering in Computer Science & Engineering",
       duration: "September 2023 – September 2027",
-      desc: "Final-year CSE student (CGPA 7.74 / 10) with hands-on experience in AI/ML, LLM systems, agentic engineering, and full-stack development.",
+      desc: "Final-year CSE student with hands-on experience in AI/ML, LLM systems, agentic engineering, and full-stack development.",
       descBullets: [
-        "CGPA 7.74 / 10 — B.E. Computer Science & Engineering",
         "2nd Prize – PersonalOS Agent, Project Parliament, Amity College",
         "3rd Place – 24-Hour MedAI Hackathon, Nagarjuna College of Engineering & Technology (2025)",
         "Special Recognition – ISL Translator, Mini Project Exhibition, Dept. of CSE (2025)"
