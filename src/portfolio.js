@@ -23,9 +23,9 @@ const greeting = {
   username: "Vikas M L",
   title: "Hi all, I'm Vikas",
   subTitle: emoji(
-    "A motivated 3rd-year CSE student 🚀 with hands-on experience in AI/ML, computer vision, and full-stack web development. Proficient in Python, TensorFlow, OpenCV, and the MERN stack — passionate about building scalable, intelligent solutions for real-world challenges."
+    "Final-year CSE undergraduate & Gen AI Engineer 🚀 — I design and ship agentic AI systems end-to-end, from LLM pipelines and multi-agent orchestration to production APIs, using PyTorch, FastAPI, LangChain and modern AI tooling."
   ),
-  resumeLink: "", // Set to empty to hide the button
+  resumeLink: "resume.pdf", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -46,16 +46,16 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What I do",
   subTitle:
-    "CSE STUDENT BUILDING REAL-WORLD AI/ML SYSTEMS AND FULL-STACK WEB APPLICATIONS",
+    "GEN AI ENGINEER BUILDING AGENTIC SYSTEMS, LLM PIPELINES, AND AI PRODUCTS — FROM MODEL TO PRODUCTION API",
   skills: [
     emoji(
-      "⚡ Design and train deep learning models for computer vision — image denoising, gesture recognition, medical imaging"
+      "⚡ Design and build autonomous multi-agent systems (Observer · Planner · Executor) with MCP tool servers, Redis task queues, and human-in-the-loop approval workflows"
     ),
     emoji(
-      "⚡ Build full-stack web applications with MERN Stack (React, Node.js, Express, MongoDB) and Python/FastAPI"
+      "⚡ Engineer LLM pipelines for RAG, confidence-based routing, and agent orchestration using LangChain, LangGraph, OpenRouter, and HuggingFace Transformers"
     ),
     emoji(
-      "⚡ Work with Oracle Cloud Infrastructure, develop accessible interfaces, and automate workflows with Python"
+      "⚡ Train deep learning models for real-world problems — phishing detection, image denoising, and computer vision — and ship them as FastAPI/Flask/Streamlit products"
     )
   ],
 
@@ -64,52 +64,56 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
+      skillName: "PyTorch",
+      fontAwesomeClassname: "fab fa-python"
+    },
+    {
       skillName: "Python",
       fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "Java",
-      fontAwesomeClassname: "fab fa-java"
+      skillName: "LangChain",
+      fontAwesomeClassname: "fas fa-link"
+    },
+    {
+      skillName: "LangGraph",
+      fontAwesomeClassname: "fas fa-project-diagram"
+    },
+    {
+      skillName: "FastAPI",
+      fontAwesomeClassname: "fas fa-bolt"
+    },
+    {
+      skillName: "HuggingFace",
+      fontAwesomeClassname: "fas fa-robot"
+    },
+    {
+      skillName: "Redis",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "ChromaDB",
+      fontAwesomeClassname: "fas fa-vector-square"
     },
     {
       skillName: "JavaScript",
       fontAwesomeClassname: "fab fa-js"
     },
     {
-      skillName: "HTML5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "CSS3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
       skillName: "ReactJS",
       fontAwesomeClassname: "fab fa-react"
     },
     {
-      skillName: "NodeJS",
-      fontAwesomeClassname: "fab fa-node"
+      skillName: "Java",
+      fontAwesomeClassname: "fab fa-java"
     },
     {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "MongoDB",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "Git",
-      fontAwesomeClassname: "fab fa-git-alt"
-    },
-    {
-      skillName: "GitHub",
+      skillName: "Git & GitHub",
       fontAwesomeClassname: "fab fa-github"
     },
     {
-      skillName: "TensorFlow",
-      fontAwesomeClassname: "fas fa-brain"
+      skillName: "Docker",
+      fontAwesomeClassname: "fab fa-docker"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -124,12 +128,13 @@ const educationInfo = {
       schoolName: "Cambridge Institute of Technology",
       logo: require("./assets/images/cit-logo.jpg"),
       subHeader: "Bachelor of Engineering in Computer Science & Engineering",
-      duration: "September 2023 – Present",
-      desc: "3rd-year CSE student with a strong foundation in data structures, algorithms, AI/ML, and full-stack development.",
+      duration: "September 2023 – September 2027",
+      desc: "Final-year CSE student (CGPA 7.74 / 10) with hands-on experience in AI/ML, LLM systems, agentic engineering, and full-stack development.",
       descBullets: [
-        "5th Place – Mini Project Exhibition, Dept. of CSE (2025)",
-        "Selected for Samsung PRISM Research Collaboration Program",
-        "3rd Place – 24-Hour MedAI Hackathon, Nagarjuna College of Engineering & Technology (2025)"
+        "CGPA 7.74 / 10 — B.E. Computer Science & Engineering",
+        "2nd Prize – PersonalOS Agent, Project Parliament, Amity College",
+        "3rd Place – 24-Hour MedAI Hackathon, Nagarjuna College of Engineering & Technology (2025)",
+        "Special Recognition – ISL Translator, Mini Project Exhibition, Dept. of CSE (2025)"
       ]
     }
   ]
@@ -141,16 +146,16 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Python & AI/ML (TensorFlow, PyTorch, OpenCV)",
+      Stack: "Python & Gen AI (PyTorch, LangChain, LangGraph, HF)",
       progressPercentage: "90%"
     },
     {
-      Stack: "Full Stack Web (MERN + Next.js + FastAPI)",
-      progressPercentage: "82%"
+      Stack: "Backend & APIs (FastAPI, Flask, Redis, WebSocket, MCP)",
+      progressPercentage: "85%"
     },
     {
-      Stack: "Java & Data Structures / Algorithms",
-      progressPercentage: "78%"
+      Stack: "Deep Learning & Computer Vision (CNNs, U-Net, OpenCV)",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -204,11 +209,23 @@ const bigProjects = {
       image: require("./assets/images/personalos-project.jpg"),
       projectName: "PersonalOS Agent",
       projectDesc:
-        "Autonomous multi-agent system (Observer · Planner · Executor) that monitors Gmail, Google Calendar, and the local filesystem via an MCP tool server, then plans and executes actions using an OpenRouter LLM. Features confidence-based routing, a real-time WebSocket approval dashboard, Twilio voice approval calls, and ChromaDB vector memory. Built for the SOLARIS X Hackathon 2026.",
+        "Autonomous multi-agent system (Observer · Planner · Executor) that monitors Gmail, Google Calendar, and the local filesystem via an MCP tool server, then plans and executes actions using an OpenRouter LLM. Features confidence-based routing, a real-time WebSocket approval dashboard, Twilio voice approval calls, and ChromaDB vector memory. Won 2nd Prize at Project Parliament, Amity College.",
       footerLink: [
         {
           name: "GitHub",
           url: "https://github.com/Vikas-M-L/mcp"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/phishguard-project.jpg"),
+      projectName: "PhishGuard",
+      projectDesc:
+        "Multi-layered AI-powered phishing URL detection system: Random Forest classifier (28 URL features) tuned with GridSearchCV on ~11,000 UCI samples, SSL/WHOIS/DNS infrastructure analysis, VirusTotal threat intelligence (90+ engines), fuzzy typosquatting detection with RapidFuzz, and a redirect-chain crawler with Rabin-Karp keyword search — all combined into a weighted risk score served through a Flask API and web UI.",
+      footerLink: [
+        {
+          name: "GitHub",
+          url: "https://github.com/Vikas-M-L"
         }
       ]
     },
@@ -346,11 +363,19 @@ const achievementSection = {
       footerLink: []
     },
     {
-      title: "Data Science & Visualization – Infosys Springboard",
+      title: "Machine Learning Certificate – Infosys Springboard",
       subtitle:
-        "Completed the Data Science and Visualization certification from Infosys Springboard, covering statistical analysis, data wrangling, and visualization techniques.",
+        "Completed the Machine Learning certification from Infosys Springboard, covering supervised/unsupervised learning, model evaluation, and hands-on ML workflows.",
       image: require("./assets/images/infosys-data.jpg"),
       imageAlt: "Infosys Springboard",
+      footerLink: []
+    },
+    {
+      title: "Samsung PRISM Virtual Internship Certificate",
+      subtitle:
+        "Recognised for the Samsung PRISM Research Collaboration Program with Samsung R&D Institute India — structured R&D work on system design, data pipeline integrity, and stakeholder requirements.",
+      image: require("./assets/images/samsung-logo.jpg"),
+      imageAlt: "Samsung R&D Institute India",
       footerLink: []
     }
   ],
@@ -391,7 +416,7 @@ const resumeSection = {
   subtitle: "Feel free to download my resume",
 
   // Please Provide with Your Podcast embeded Link
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
